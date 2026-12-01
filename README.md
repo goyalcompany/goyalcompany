@@ -34,18 +34,18 @@ I am a Performance-driven Software Development Engineer with a deep focus on **M
 
 ### 📊 GitHub Analytics
 
-![Sourav's GitHub stats](https://github-readme-stats.vercel.app/api?username=souravkgit&show_icons=true&theme=tokyonight&rank_icon=github&count_private=true)
+![Sourav's GitHub stats](https://github-readme-stats.vercel.app/api?username=goyalcompany&show_icons=true&theme=tokyonight&rank_icon=github&count_private=true)
 
 #### 🚀 Coding Activity
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=souravkgit&theme=tokyonight&hide_border=false)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=goyalcompany&theme=tokyonight&hide_border=false)
 
 #### 🛠 Top Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=souravkgit&layout=compact&theme=tokyonight&hide_border=false&langs_count=6)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=goyalcompany&layout=compact&theme=tokyonight&hide_border=false&langs_count=6)
 
 ---
 
 ### 🏆 GitHub Trophies
-[![](\https://github-profile-trophy.vercel.app/?username=souravkgit&theme=tokyonight&no-frame=false&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+[![](\https://github-profile-trophy.vercel.app/?username=goyalcompany&theme=tokyonight&no-frame=false&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 ---
 
@@ -56,5 +56,5 @@ If you find my projects helpful, consider supporting my journey!
 
 ---
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=souravkgit&icon=0&color=9" alt="Visit Count" />
+  <img src="https://visitcount.itsvg.in/api?id=goyalcompany&icon=0&color=9" alt="Visit Count" />
 </p>
